@@ -75,6 +75,9 @@ npm run dev
 
 This starts both the server (port 3000) and client (port 5173) concurrently.
 
+> To start only the client: `cd client && npm run dev`
+> To start only the server: `cd server && npm run dev`
+
 - Client: http://localhost:5173
 - Server: http://localhost:3000
 
