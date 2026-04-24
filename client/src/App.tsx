@@ -1,5 +1,5 @@
 import Navbar from '@/components/Navbar';
-import Home from '@/pages/Home';
+import Home from '@/index';
 
 export default function App() {
   return (
